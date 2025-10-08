@@ -1,0 +1,31 @@
+Complex Project Schedule
+Project Name,Untitled Project
+Total Subtasks,1
+Total Blocks,10
+Total Days,4
+Estimated Completion,"Tue, Sep 16, 2025"
+
+Subtask Summary
+Name,Estimated Time (h),Buffer %,Priority,Status,Dependencies
+Design Phase,8,0,medium,not_started,None
+
+Critical Path
+Sequence,Subtask Name
+1,Design Phase
+
+Detailed Schedule
+Day,Date,Start Time,End Time,Duration (min),Subtask,Priority,Type
+1,"Sep 11, 2025",08:00,09:00,60,Design Phase,medium,Work
+1,"Sep 11, 2025",09:15,10:15,60,Design Phase,medium,Work
+1,"Sep 11, 2025",10:30,11:30,60,Design Phase,medium,Work
+2,"Sep 12, 2025",08:00,09:00,60,Design Phase,medium,Work
+2,"Sep 12, 2025",09:15,10:15,60,Design Phase,medium,Work
+2,"Sep 12, 2025",10:30,11:30,60,Design Phase,medium,Work
+3,"Sep 13, 2025",08:00,09:00,60,Design Phase,medium,Work
+3,"Sep 13, 2025",09:15,10:15,60,Design Phase,medium,Work
+3,"Sep 13, 2025",10:30,11:30,60,Unknown Task,Medium,Buffer
+4,"Sep 14, 2025",08:00,08:12,12,Unknown Task,Medium,Buffer
+
+Buffer Analysis
+Total Buffer Blocks,2
+Buffer Blocks Ratio,20.0%
